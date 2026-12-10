@@ -28,12 +28,7 @@ def check_libraries() -> None:
 
 def check_spark() -> None:
     """Start a local Spark session, show a small DataFrame, then stop Spark."""
-    spark = (
-        SparkSession.builder
-        .master("local[*]")
-        .appName("env-check")
-        .getOrCreate()
-    )
+    spark = SparkSession.builder.master("local[*]").appName("env-check").getOrCreate()
     spark.sparkContext.setLogLevel("ERROR")
 
     data = [
