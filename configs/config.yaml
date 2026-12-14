@@ -1,0 +1,13 @@
+project:
+  name: retail-demand-forecasting
+
+paths:
+  raw: data/raw/m5
+  bronze: data/bronze/m5
+  silver: data/silver/m5
+  gold: data/gold
+
+aws:
+  region: ap-south-1
+  bucket: m5-demand-abhijna-2026a
+  athena_database: m5_db

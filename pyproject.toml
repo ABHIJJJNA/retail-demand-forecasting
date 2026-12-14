@@ -6,6 +6,7 @@ readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
     "boto3>=1.44.20",
+    "duckdb>=2.0.1",
     "kaggle>=2.2.5",
     "lightgbm>=4.7.0",
     "matplotlib>=3.11.2",
