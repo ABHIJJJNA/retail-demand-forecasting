@@ -19,3 +19,11 @@ Download the raw dataset:
 - Minimum sell_price is $0.01 in every category: likely placeholder prices; flagged for cleaning.
 - 64% of item-store pairs launched after the first week of data (CA_3 59.9% to WI_2 71.0%).
   Pre-launch zeros are not real demand, so silver drops days before each pair's first price week.
+- Total demand rose from ~26k to ~42k units/day (2011-2016), but units per product fell
+  (1.73 to 1.25 by 2015): growth comes from range expansion (15k to 30k item-stores), not higher per-item sales.
+- Weekends are busiest: Saturday/Sunday ~41k units/day vs ~30k on Tue-Thu. Day of week is a key feature.
+- Store size varies ~2.7x: CA_3 sells 5,854 units/day, CA_4 2,155.
+- FOODS sells 17% more on SNAP days (HOBBIES +2.5%, HOUSEHOLD +3.5%). SNAP days also fall early in the month,
+  so the effect is tested properly with difference-in-differences in Phase 4.
+- Stores are closed on 25 December (11-20 units chain-wide); these days are excluded from training and evaluation.
+- Top 20% of products make 67% of units sold.
