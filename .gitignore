@@ -13,3 +13,5 @@ spark-warehouse/
 metastore_db/
 derby.log
 .ruff_cache/
+# DuckDB temporary files
+.tmp/

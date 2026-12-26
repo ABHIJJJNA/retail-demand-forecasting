@@ -27,3 +27,13 @@ Download the raw dataset:
   so the effect is tested properly with difference-in-differences in Phase 4.
 - Stores are closed on 25 December (11-20 units chain-wide); these days are excluded from training and evaluation.
 - Top 20% of products make 67% of units sold.
+
+## Statistical findings
+- **SNAP effect:** difference-in-differences across three states shows SNAP days raise FOODS sales by 13%
+  (95% CI 12.4% to 13.8%), below the 17% from a simple comparison, which also picks up time-of-month effects.
+  HOBBIES and HOUSEHOLD, used as placebo tests, show no significant effect.
+- **Demand profiles:** factor analysis reduces 8 product measurements to 3 factors: popularity,
+  price-change activity and cheapness. HOBBIES scores lowest on popularity (mostly slow movers),
+  so forecast errors are reported per category.
+- **Limitation:** price is used as a model input only. No causal price effect is claimed, because
+  exploratory tests gave contradictory results for price cuts and price rises.
