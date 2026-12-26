@@ -15,3 +15,7 @@ aws:
 features:
   horizon: 28
   start_date: "2014-01-01"
+
+backtest:
+  last_day: 1941
+  n_folds: 3
