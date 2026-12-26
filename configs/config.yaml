@@ -11,3 +11,7 @@ aws:
   region: ap-south-1
   bucket: m5-demand-abhijna-2026a
   athena_database: m5_db
+
+features:
+  horizon: 28
+  start_date: "2014-01-01"
