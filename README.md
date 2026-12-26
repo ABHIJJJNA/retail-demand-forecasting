@@ -37,3 +37,15 @@ Download the raw dataset:
   so forecast errors are reported per category.
 - **Limitation:** price is used as a model input only. No causal price effect is claimed, because
   exploratory tests gave contradictory results for price cuts and price rises.
+
+## Forecasting setup
+- **Features:** 25.7M rows of calendar, SNAP, event, price and sales-history features. Sales history uses only
+  days at least 28 days old, matching the 28-day forecast horizon, so no future data leaks into training.
+- **Backtest:** 3 back-to-back 28-day test periods, each trained only on earlier days.
+- **Metrics:** WAPE (size of errors) and bias (over- or under-forecasting). Both are needed: always predicting 0
+  scores 100% WAPE, better than the baseline on HOBBIES, but has -100% bias and would leave shelves empty.
+
+| Baseline (WAPE, all folds) | FOODS | HOBBIES | HOUSEHOLD | All |
+|---|---|---|---|---|
+| Same day 4 weeks ago | 83.4% | 122.8% | 98.6% | 90.6% |
+| 28-day average | 71.0% | 104.3% | 83.3% | **77.0%** |
